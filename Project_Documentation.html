@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fresh Corner - Project Documentation</title>
+<style>body{font-family:Arial,sans-serif;max-width:900px;margin:30px auto;padding:0 20px;line-height:1.6;color:#333}h1,h2{color:#a53d70}pre{background:#f7edf2;padding:15px;white-space:pre-wrap}li{margin:6px 0}</style>
+</head>
+<body>
+<h1>Fresh Corner Neighborhood Grocery Store</h1>
+<p><strong>Course:</strong> CNC111 - Network and Web Programming<br /><strong>Project Phase:</strong> Phase II Implementation</p>
+<h2>Stakeholders</h2>
+<ul><li>Customer: browses products, views product details, manages cart, and places an order.</li><li>Store owner: manages products and stock through the existing owner page.</li><li>Delivery staff: views and updates delivery status through the existing delivery page.</li><li>Store administrator: maintains product and order information in the database.</li></ul>
+<h2>Functional Requirements</h2>
+<ol><li>The website shall display grocery products with names, categories, prices, images, and stock.</li><li>The customer shall search products and filter them by category.</li><li>The customer shall open a product details page to view product information.</li><li>The customer shall add a product to the cart and increase, decrease, or remove its quantity.</li><li>The website shall update the cart item count and calculate the cart total.</li><li>The customer shall provide checkout information and choose delivery or store pickup.</li><li>The website shall validate checkout input in JavaScript and PHP.</li><li>The PHP server shall return product data as JSON for JavaScript to display using AJAX.</li><li>The website shall save order records and order items in the database.</li></ol>
+<h2>Non-Functional Requirements</h2>
+<ul><li>Usability: labels, buttons, and validation messages shall be understandable.</li><li>Responsive design: pages shall adapt to desktop and smaller screens.</li><li>Maintainability: HTML, CSS, JavaScript, PHP, and SQL shall be kept in separate files.</li><li>Data integrity: the server shall check available product stock before saving an order.</li></ul>
+<h2>Simple Use Case Diagram</h2>
+<pre>Customer  ----> Browse/Search Products
+Customer  ----> View Product Details
+Customer  ----> Manage Shopping Cart
+Customer  ----> Validate Checkout / Place Order
+Owner     ----> Manage Products and Stock
+Delivery  ----> Update Delivery Status
+Website   ----> Fetch Product JSON (AJAX) from PHP
+PHP       ----> Read Products / Save Orders in Database</pre>
+<h2>Implementation</h2>
+<p>Frontend: HTML, external CSS, JavaScript. Data exchange: JSON through AJAX (fetch). Server-side: PHP. Database: MySQL/MariaDB in XAMPP. Database setup is provided in <code>database.sql</code>.</p>
+</body>
+</html>
