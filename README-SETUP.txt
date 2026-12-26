@@ -1,25 +1,41 @@
-FRESH CORNER - PHASE II SETUP (XAMPP)
+FRESH CORNER - NEIGHBORHOOD GROCERY STORE (CNC111, PHASE II)
 
-1. Copy the Online Grocery_Store folder into:
-   C:\xampp\htdocs\
+SETUP (XAMPP)
+1. Copy the "Online Grocery_Store" folder into C:\xampp\htdocs\
+2. Start Apache and MySQL from the XAMPP Control Panel.
+3. Open http://localhost/Online%20Grocery_Store/
+   (Do not open the files by double-clicking them; PHP needs the server.)
+4. The database is created automatically on the first visit.
+   To reset it, open http://localhost/phpmyadmin and import database.sql.
+   Warning: importing it again deletes all existing data.
+5. The connection settings are in api/db.php (default: user root, blank password).
 
-2. Open XAMPP Control Panel and start Apache and MySQL.
+DATABASE (fresh_corner)
+users, products, orders, order_items, cart_items
+It includes 24 sample products.
 
-3. Open this address in your browser:
-   http://localhost/Online%20Grocery_Store/home_page/index.html
+DEMO LOGINS
+Owner:    owner@freshcorner.com / owner123
+Delivery: delivery@freshcorner.com / delivery123
+Customers create their own account on the Sign up page.
 
-4. Set up the database:
-   - Open http://localhost/phpmyadmin
-   - Click Import
-   - Choose database.sql from the Online Grocery_Store folder
-   - Click Import / Go
+PROJECT STRUCTURE
+home_page/, pages/   HTML pages
+css/style.css        Styles
+images/              Product images
+api/index.php        Server actions (returns JSON)
+api/db.php           Database connection
+database.sql         Tables and sample data
+JS/utils.js          Helpers and validation
+JS/api.js            AJAX (XMLHttpRequest) and stored data
+JS/cart.js           Shopping cart
+JS/products.js       Catalog, search, offers, product details
+JS/auth.js           Sign up, log in, log out, top bar
+JS/account.js        Checkout and order history
+JS/owner.js          Owner dashboard
+JS/delivery.js       Delivery dashboard
+JS/main.js           Events and startup (loaded last)
 
-   The SQL script creates the fresh_corner database and the products,
-   orders, and order_items tables and inserts the site's 23 sample products.
-
-5. The PHP database connection is in api/db.php. It uses the default XAMPP
-   account (username root, blank password). If you set a MySQL password,
-   update that file to match it.
-
-Import database.sql again for this version (it resets the tables).
-Demo logins: owner@freshcorner.com / owner123 and delivery@freshcorner.com / delivery123.
+HOW A REQUEST WORKS
+Click -> JavaScript -> XMLHttpRequest -> api/index.php?action=... -> MySQL
+      -> PHP replies with JSON -> JSON.parse -> the page updates without reloading

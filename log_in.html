@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log In - Fresh Corner</title>
+
+    <link rel="stylesheet" href="../css/style.css?v=6" />
+    <script src="../JS/utils.js?v=7" defer="defer"></script>
+    <script src="../JS/api.js?v=7" defer="defer"></script>
+    <script src="../JS/cart.js?v=7" defer="defer"></script>
+    <script src="../JS/products.js?v=7" defer="defer"></script>
+    <script src="../JS/auth.js?v=7" defer="defer"></script>
+    <script src="../JS/account.js?v=7" defer="defer"></script>
+    <script src="../JS/owner.js?v=7" defer="defer"></script>
+    <script src="../JS/delivery.js?v=7" defer="defer"></script>
+    <script src="../JS/main.js?v=7" defer="defer"></script>
+</head>
+
+<body>
+
+<header id="top-nav">
+    <div class="nav-left">
+        <a href="../home_page/index.html" class="logo">Fresh Corner</a>
+        <ul class="nav-links">
+            <li><a href="../home_page/index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="offers.html">Offers &amp; New</a></li>
+        </ul>
+    </div>
+
+    <div class="nav-right">
+        <a href="cart.html" class="cart-btn">
+            Cart <span id="cart-count" class="cart-badge">0</span>
+        </a>
+        <a href="sign_up.html">Sign up</a>
+    </div>
+</header>
+
+<main class="container auth-layout">
+
+    <h1 class="section-title">Welcome Back!</h1>
+
+    <div class="auth-switch">
+        <a href="log_in.html" class="current">Log In</a>
+        <a href="sign_up.html">Create Account</a>
+    </div>
+
+    <div class="card-box">
+
+        <h2>Log In to Your Account</h2>
+
+        <form id="login-form">
+
+            <div class="form-group">
+                <label for="login-role">Account Type</label>
+
+                <select id="login-role">
+                    <option value="customer">Customer</option>
+                    <option value="owner">Store Owner</option>
+                    <option value="delivery">Delivery Person</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="login-email">Email Address</label>
+
+                <input type="email"
+                       id="login-email"
+                       placeholder="Enter your email"
+                       required="required" />
+            </div>
+
+            <div class="form-group">
+                <label for="login-password">Password</label>
+
+                <input type="password"
+                       id="login-password"
+                       placeholder="Enter your password"
+                       required="required" />
+            </div>
+
+            <button type="submit" class="btn-green">
+                Log In
+            </button>
+
+        </form>
+
+        <p style="margin-top:20px;text-align:center;">
+            Don't have an account?
+            <a href="sign_up.html" style="color:#c0447b;">
+                Sign Up
+            </a>
+        </p>
+
+        <div style="margin-top:20px;font-size:13px;color:#927786;">
+            <p><strong>Demo Owner Account</strong></p>
+            <p>owner@freshcorner.com</p>
+            <p>owner123</p>
+
+            <br />
+
+            <p><strong>Demo Delivery Account</strong></p>
+            <p>delivery@freshcorner.com</p>
+            <p>delivery123</p>
+        </div>
+
+    </div>
+
+</main>
+
+<footer class="footer">
+    &#169; 2026 Fresh Corner Neighborhood Grocery Store
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,504 @@
+
+/* =====================================
+   FRESH CORNER - WHITE & PINK THEME
+===================================== */
+
+/* Universal selector: applies to every element */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* Element selectors: style all tags of that type */
+body {
+    background: #fffafd;
+    color: #49313d;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* NAVIGATION */
+
+/* Top bar (id selector: one unique element) */
+#top-nav {
+    background: white;
+    padding: 16px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 1px solid #f5dce7;
+    box-shadow: 0 3px 12px rgba(180, 80, 125, .08);
+}
+
+.nav-left,
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #cc5487;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 10px;
+}
+
+.nav-links a {
+    padding: 8px 12px;
+    border-radius: 8px;
+    color: #68485a;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background: #fce8f1;
+    color: #c0447b;
+}
+
+/* Child selector (>) and :not() - links directly inside nav-right, except the cart */
+.nav-right > a:not(.cart-btn) {
+    color: #a53d70;
+    font-weight: 600;
+}
+
+/* Search box */
+.search-box {
+    display: flex;
+    background: #fff5f9;
+    border: 1px solid #f0ccdc;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.search-box input {
+    width: 180px;
+    padding: 10px;
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+.search-box button {
+    border: none;
+    background: #d65d91;
+    color: white;
+    padding: 9px 14px;
+}
+
+.cart-btn {
+    background: #fde8f1;
+    padding: 8px 14px;
+    border-radius: 8px;
+    color: #a53d70;
+    font-weight: bold;
+}
+
+.cart-badge {
+    background: #cc5487;
+    color: white;
+    padding: 2px 7px;
+    border-radius: 50%;
+    font-size: 12px;
+}
+
+/* MAIN CONTAINER */
+
+/* Page layout and headings */
+.container {
+    max-width: 1150px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    font-size: 25px;
+    color: #a53d70;
+    margin: 30px 0 20px;
+}
+
+/* HERO */
+
+#welcome-banner,
+/* Banner on the home page */
+.hero-banner {
+    background: linear-gradient(135deg, #f8dce8, #fff0f6);
+    padding: 50px;
+    border-radius: 18px;
+    margin-bottom: 35px;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.hero-text h1 {
+    font-size: 34px;
+    color: #96365f;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    color: #77596a;
+    margin-bottom: 22px;
+}
+
+/* BUTTONS */
+
+.btn-dark,
+/* Buttons. :hover applies while the mouse is over one */
+.btn-green {
+    display: inline-block;
+    border: none;
+    background: #d65d91;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: .2s;
+}
+
+.btn-dark:hover,
+.btn-green:hover {
+    background: #b94378;
+}
+
+.btn-green {
+    width: 100%;
+}
+
+.btn-dark {
+    width: auto;
+}
+
+/* CATEGORIES */
+
+/* Category filter buttons */
+.category-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.category-pill {
+    background: white;
+    border: 1px solid #edc5d7;
+    color: #a53d70;
+    padding: 10px 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.category-pill:hover,
+.category-pill.active {
+    background: #d65d91;
+    color: white;
+}
+
+/* PRODUCTS */
+
+/* Product cards grid */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 20px;
+}
+
+.product-card {
+    background: white;
+    border: 1px solid #f1d5e1;
+    border-radius: 14px;
+    padding: 17px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(180, 80, 125, .06);
+    transition: .2s;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+}
+
+.product-img {
+    width: 100%;
+    height: 145px;
+    object-fit: contain;
+    margin-bottom: 12px;
+    background: white;
+}
+
+.product-card h3 {
+    font-size: 17px;
+    margin-bottom: 6px;
+    color: #68485a;
+}
+
+.product-category {
+    color: #9b8290;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 19px;
+    font-weight: bold;
+    color: #bd477d;
+    margin-bottom: 14px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #a58e9a;
+    font-size: 14px;
+    margin-right: 5px;
+}
+
+.offer-tag {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #d65d91;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 6px;
+    font-size: 11px;
+}
+
+/* FORMS AND CARDS */
+
+/* White content boxes */
+.card-box {
+    background: white;
+    border: 1px solid #f0d1df;
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 22px;
+    box-shadow: 0 4px 15px rgba(180, 80, 125, .06);
+}
+
+.card-box h2 {
+    color: #a53d70;
+    margin-bottom: 15px;
+}
+
+/* Forms. :focus applies to the selected input */
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #68485a;
+}
+
+.form-group input,
+.form-group select,
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #e9c6d6;
+    border-radius: 7px;
+    background: #fffafd;
+    color: #49313d;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: 2px solid #f5c4d8;
+    border-color: #d65d91;
+}
+
+/* TABLES */
+
+/* Cart table */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.cart-table th,
+.cart-table td {
+    padding: 13px;
+    text-align: left;
+    border-bottom: 1px solid #f1d5e1;
+}
+
+.cart-table th {
+    background: #fff0f6;
+    color: #96365f;
+}
+
+.cart-thumb {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+/* LOGIN AND SIGNUP */
+
+/* Login and sign up layout */
+.auth-layout {
+    max-width: 520px;
+    margin: 40px auto;
+}
+
+.auth-switch {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.auth-switch a {
+    flex: 1;
+    text-align: center;
+    padding: 11px;
+    border-radius: 8px;
+    background: #fde8f1;
+    color: #a53d70;
+    font-weight: bold;
+}
+
+.auth-switch a.current {
+    background: #d65d91;
+    color: white;
+}
+
+/* FOOTER */
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+    border-top: 1px solid #f1d5e1;
+    color: #9b8290;
+    font-size: 14px;
+}
+
+/* DASHBOARD */
+
+/* Owner and delivery dashboards */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px;
+}
+
+.dashboard-stat {
+    background: #fff0f6;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #f0d1df;
+}
+
+.dashboard-stat h3 {
+    color: #a53d70;
+}
+
+button:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+/* RESPONSIVE */
+
+/* Media query: these rules apply only on screens up to 768px wide (responsive design) */
+@media(max-width: 768px) {
+    #top-nav {
+        padding: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+    }
+
+    .nav-left,
+    .nav-right {
+        gap: 10px;
+    }
+
+    #welcome-banner,
+    .hero-banner {
+        padding: 25px;
+    }
+
+    .hero-text h1 {
+        font-size: 25px;
+    }
+
+    .cart-table {
+        display: block;
+        overflow-x: auto;
+    }
+}
+
+
+/* Product details and compact cart quantity controls */
+/* Product card preview (class selectors) */
+.product-preview { color: inherit; display: block; cursor: pointer; }
+.product-preview h3:hover { color: #1761a0; }
+.product-preview:focus { outline: 2px solid #1761a0; outline-offset: 3px; }
+.inline-product-details { margin-top: 14px; padding: 12px; border: 1px solid #e5e5e5; border-radius: 8px; background: #fafafa; }
+.inline-product-details img { width: 100%; max-height: 180px; object-fit: contain; }
+.inline-product-details h4 { margin: 8px 0; }
+.inline-product-details p { margin: 6px 0; }
+/* The - quantity + control, laid out with flexbox */
+.quantity-control { display: flex; align-items: center; justify-content: center; gap: 16px; background: #d65d91; color: white; border-radius: 8px; padding: 7px 12px; width: 100%; box-sizing: border-box; font-weight: bold; }
+.quantity-control button { border: 0; background: white; color: #d65d91; width: 30px; height: 30px; border-radius: 6px; font-size: 20px; cursor: pointer; font-weight: bold; }
+.quantity-control button:hover { background: #f9e5ef; }
+/* Details page: two columns using CSS grid */
+.product-detail-card { display: grid; grid-template-columns: minmax(220px, 1fr) minmax(250px, 1fr); gap: 30px; align-items: center; }
+.product-detail-card img { width: 100%; max-height: 360px; object-fit: contain; }
+.product-detail-card h1 { color: #68485a; }
+.product-detail-card .quantity-control, .product-detail-card .btn-green { max-width: 260px; }
+/* On small screens the two columns become one */
+@media (max-width: 650px) { .product-detail-card { grid-template-columns: 1fr; } }
+
+/* Heading for screen readers only (not visible) */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* Don't flash Log in / Sign up before we know who is logged in */
+/* Attribute selector: href ends with the file name */
+body:not(.nav-ready) .nav-right a[href$="log_in.html"],
+body:not(.nav-ready) .nav-right a[href$="sign_up.html"] { visibility: hidden; }
+
+/* No shopping cart for the owner */
+/* Hide cart features when the owner is logged in */
+body.is-owner .cart-btn,
+body.is-owner a[href$="cart.html"],
+body.is-owner .add-to-cart-btn,
+body.is-owner .quantity-control { display: none !important; }

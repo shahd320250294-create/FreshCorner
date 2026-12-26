@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Cart &amp; Checkout - Fresh Corner</title>
+    <link rel="stylesheet" href="../css/style.css?v=6" />
+</head>
+<body>
+
+    <!-- =========================================
+         1. TOP NAVIGATION BAR
+         ========================================= -->
+    <div class="navbar" id="top-nav">
+        <div class="nav-left">
+            <a href="../home_page/index.html" class="logo">Fresh Corner</a>
+            <ul class="nav-links">
+                <li><a href="../home_page/index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="offers.html">Offers &amp; New</a></li>
+            </ul>
+        </div>
+        <div class="nav-right">
+            <a href="cart.html" class="cart-btn">
+                Cart <span class="cart-badge" id="cart-count">0</span>
+            </a>
+            <a href="log_in.html">Log in</a>
+            <a href="sign_up.html">Sign up</a>
+        </div>
+    </div>
+
+    <!-- =========================================
+         2. CART TABLE &amp; CHECKOUT FORM
+         ========================================= -->
+    <div class="container">
+        <h1 class="section-title">Your Shopping Cart</h1>
+
+        <h2 class="sr-only">Cart items</h2>
+        <!-- Selected Items Table -->
+        <div class="card-box">
+            <table class="cart-table">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Subtotal</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="cart-items-body">
+                    <!-- JavaScript will automatically insert cart items here -->
+                </tbody>
+            </table>
+            <h3>Total: <span id="cart-total" style="color: #bd477d;">$0.00</span></h3>
+        </div>
+
+        <!-- Order Confirmation &amp; Fulfillment Method -->
+        <h2 class="section-title">Checkout &amp; Order Confirmation</h2>
+        <form class="card-box" id="checkout-form">
+            
+            <div class="form-group">
+                <label for="delivery-method">Order Method</label>
+                <select id="delivery-method">
+                    <option value="Delivery to Location">Delivery to Location</option>
+                    <option value="Get it Ready for Pickup">Get it Ready for Store Pickup</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="order-name">Full Name</label>
+                <input type="text" id="order-name" placeholder="Enter your full name" required="required" />
+            </div>
+
+            <div class="form-group">
+                <label for="order-phone">Phone Number</label>
+                <input type="tel" id="order-phone" placeholder="e.g. 010-1234-5678" required="required" />
+            </div>
+
+            <div class="form-group">
+                <label for="order-address">Delivery Address (Required if Delivery is selected)</label>
+                <input type="text" id="order-address" placeholder="Street name, Building number, Apartment" />
+            </div>
+
+            <button type="submit" class="btn-green">Confirm Order</button>
+        </form>
+    </div>
+
+    <!-- =========================================
+         3. FOOTER
+         ========================================= -->
+    <div class="footer">
+        <p>&#169; 2026 Fresh Corner Neighborhood Grocery Store</p>
+    </div>
+
+    <script src="../JS/utils.js?v=7"></script>
+    <script src="../JS/api.js?v=7"></script>
+    <script src="../JS/cart.js?v=7"></script>
+    <script src="../JS/products.js?v=7"></script>
+    <script src="../JS/auth.js?v=7"></script>
+    <script src="../JS/account.js?v=7"></script>
+    <script src="../JS/owner.js?v=7"></script>
+    <script src="../JS/delivery.js?v=7"></script>
+    <script src="../JS/main.js?v=7"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Fresh Corner - Grocery Store</title>
+
+    <link rel="stylesheet" href="../css/style.css?v=6" />
+    <script src="../JS/utils.js?v=7" defer="defer"></script>
+    <script src="../JS/api.js?v=7" defer="defer"></script>
+    <script src="../JS/cart.js?v=7" defer="defer"></script>
+    <script src="../JS/products.js?v=7" defer="defer"></script>
+    <script src="../JS/auth.js?v=7" defer="defer"></script>
+    <script src="../JS/account.js?v=7" defer="defer"></script>
+    <script src="../JS/owner.js?v=7" defer="defer"></script>
+    <script src="../JS/delivery.js?v=7" defer="defer"></script>
+    <script src="../JS/main.js?v=7" defer="defer"></script>
+</head>
+
+<body>
+
+<header id="top-nav">
+
+    <div class="nav-left">
+
+        <a href="index.html" class="logo">
+            Fresh Corner
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="../pages/products.html">Products</a></li>
+            <li><a href="../pages/offers.html">Offers &amp; New</a></li>
+        </ul>
+
+    </div>
+
+
+    <div class="nav-right">
+
+        <form class="search-box" action="../pages/products.html">
+            <input type="text" name="search"
+                   placeholder="Search products..." />
+            <button type="submit">Search</button>
+        </form>
+        <a href="../pages/cart.html" class="cart-btn">
+            Cart <span id="cart-count" class="cart-badge">0</span>
+        </a>
+        <a href="../pages/log_in.html">Log in</a>
+        <a href="../pages/sign_up.html">Sign up</a>
+
+    </div>
+
+</header>
+
+<div class="container">
+    <div id="welcome-banner">
+        <div class="hero-text">
+            <h1>Fresh groceries from your neighborhood store</h1>
+            <p>
+                Browse products, check prices, and order online
+                for quick store pickup or delivery to your door.
+            </p>
+            <a href="../pages/products.html" class="btn-dark">
+                Start Shopping
+            </a>
+        </div>
+    </div>
+
+    <div>
+        <h2 class="section-title">Shop by Category</h2>
+        <div class="category-list">
+            <a href="../pages/products.html" class="category-pill">Dairy &amp; Eggs</a>
+            <a href="../pages/products.html" class="category-pill">Bakery</a>
+            <a href="../pages/products.html" class="category-pill">Juices &amp; Drinks</a>
+            <a href="../pages/products.html" class="category-pill">Snacks</a>
+            <a href="../pages/products.html" class="category-pill">Pantry</a>
+            <a href="../pages/products.html" class="category-pill">Sauces</a>
+            <a href="../pages/products.html" class="category-pill">Household</a>
+        </div>
+    </div>
+
+
+    <div>
+        <h2 class="section-title">
+            Today's Offers &amp; Fresh Arrivals
+        </h2>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <span class="offer-tag">30% OFF</span>
+                <img class="product-img" src="../images/Milk_Almara3i.png" alt="Fresh Milk" />
+                <h3>Fresh Full-Cream Milk (1L)</h3>
+                <p class="product-category">Dairy &amp; Eggs</p>
+                <p class="price"> <span class="old-price"> 60 EGP </span> 40 EGP </p>
+                <button class="btn-green add-to-cart-btn" data-id="1" type="button"> Add to Cart </button>
+            </div>
+
+
+            <div class="product-card"> 
+                <span class="offer-tag">New Arrival</span>
+                <img class="product-img" src="../images/Bake_Rolz.png" alt="Toast Bread" />
+                <h3>Whole Wheat Toast Bread</h3>
+                <p class="product-category">Bakery</p>
+                <p class="price">15 EGP</p>
+                <button class="btn-green add-to-cart-btn" data-id="3" type="button"> Add to Cart </button>
+            </div>
+
+
+            <div class="product-card"> 
+                <span class="offer-tag">New Arrival</span>
+                <img class="product-img" src="../images/Mountain_dew.png" alt="Mountain Dew" />
+                <h3>Mountain Dew</h3>
+                <p class="product-category">Juices &amp; Drinks</p>
+                <p class="price">25 EGP</p>
+                <button class="btn-green add-to-cart-btn" data-id="3" type="button"> Add to Cart </button>
+            </div>
+
+
+            <div class="product-card">
+                <span class="offer-tag">20% OFF</span>
+                <img class="product-img" src="../images/Heinz_Salsa.png" alt="Heinz Tomato Paste" />
+                <h3>Heinz Tomato Paste</h3>
+                <p class="product-category">Sauces</p>
+                <p class="price">30 EGP</p>
+                <button class="btn-green add-to-cart-btn" data-id="24" type="button">Add to Cart</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer class="footer">
+    <p>&#169; 2026 Fresh Corner Neighborhood Grocery Store</p>
+</footer>
+
+</body>
+</html>
