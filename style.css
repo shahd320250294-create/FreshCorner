@@ -34,7 +34,7 @@ button {
 
 /* NAVIGATION */
 
-/* Top bar (id selector: one unique element) */
+/* id selector: one unique element */
 #top-nav {
     background: white;
     padding: 16px 35px;
